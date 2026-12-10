@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">공개 활동, Rank: C</title>
-        <desc id="descId">받은 스타 수: 0, 전체 커밋 수  (작년) : 97, PR 횟수: 16, 이슈 개수: 3, (작년) 기여: 3</desc>
+        <title id="titleId">공개 활동, Rank: C+</title>
+        <desc id="descId">받은 스타 수: 0, 전체 커밋 수  (작년) : 115, PR 횟수: 22, 이슈 개수: 4, (작년) 기여: 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 221.2950330702542;
+        stroke-dashoffset: 209.05820277484256;
       }
     }
   
@@ -173,7 +173,7 @@
         x="174.01"
         y="12.5"
         data-testid="commits"
-      >97</text>
+      >115</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >16</text>
+      >22</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -203,7 +203,7 @@
         x="174.01"
         y="12.5"
         data-testid="issues"
-      >3</text>
+      >4</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
