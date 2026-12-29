@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">공개 활동, Rank: C+</title>
-        <desc id="descId">받은 스타 수: 0, 전체 커밋 수  (작년) : 115, PR 횟수: 22, 이슈 개수: 4, (작년) 기여: 3</desc>
+        <desc id="descId">받은 스타 수: 0, 전체 커밋 수  (작년) : 116, PR 횟수: 22, 이슈 개수: 4, (작년) 기여: 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 209.05820277484256;
+        stroke-dashoffset: 208.97388903706283;
       }
     }
   
@@ -173,7 +173,7 @@
         x="174.01"
         y="12.5"
         data-testid="commits"
-      >115</text>
+      >116</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
